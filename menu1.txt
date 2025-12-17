@@ -1,0 +1,6 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+1)ไก่ทอด
+2)ข้าวผัดไก่เกาหลี
+3)ข้าวหมกไก่
+พิสิษฐ์ กุมภา
